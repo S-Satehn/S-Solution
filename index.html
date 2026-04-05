@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S-Solution | Automatización B2B para Comunidades</title>
+    <meta name="description" content="Automatizamos tu comunidad para que tú solo te preocupes por el contenido. Soluciones de bots, integración web y escalabilidad.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">S<span>.</span>Solution</div>
+            <a href="#contacto" class="btn btn-outline">Solicitar Auditoría</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">Automatizamos tu comunidad <br><span class="text-accent">para que tú solo te preocupes por el contenido</span></h1>
+                <p class="hero-subtitle">Infraestructura, integración y bots a medida para creadores y administradores de alto rendimiento.</p>
+                <a href="#contacto" class="btn btn-primary">Solicitar Auditoría Gratuita</a>
+            </div>
+        </section>
+
+        <section class="services bg-darker">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Infraestructura para el éxito</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Bots Custom (Miximeow)</h3>
+                        <p>Automatización de tareas, gestión de tickets de soporte y sistemas de filtros proactivos.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🔗</div>
+                        <h3>Integración Web & E-commerce</h3>
+                        <p>Catálogos sincronizados en tiempo real entre tu tienda y tu comunidad de Discord.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Escalabilidad de Servidor</h3>
+                        <p>Infraestructura diseñada para soportar picos de tráfico masivos sin caída de rendimiento.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="use-cases">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Problemas que resolvemos</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="cases-grid">
+                    <div class="case-item">
+                        <div class="case-stat text-accent">-80%</div>
+                        <div class="case-desc">Reducción drástica en tickets manuales mediante respuestas y flujos 100% automatizados.</div>
+                    </div>
+                    <div class="case-item">
+                        <div class="case-stat text-accent">24/7</div>
+                        <div class="case-desc">Protección y filtros antispam trabajando de manera autónoma, protegiendo a tus usuarios.</div>
+                    </div>
+                    <div class="case-item">
+                        <div class="case-stat text-accent">+150%</div>
+                        <div class="case-desc">Aumento en conversión de ventas al integrar catálogos directo en los canales de la comunidad.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2>Comienza la transición</h2>
+                    <p>Déjanos tus datos mínimos y te contactaremos de inmediato para analizar la estructura de tu comunidad y cómo podemos optimizarla.</p>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="webhookForm" class="form">
+                        <div class="form-group">
+                            <label for="name">Nombre / Alias</label>
+                            <input type="text" id="name" name="name" required placeholder="Ej. AdminXYZ">
+                        </div>
+                        <div class="form-group">
+                            <label for="serverLink">Enlace del Servidor (o Comunidad)</label>
+                            <input type="url" id="serverLink" name="serverLink" required placeholder="https://discord.gg/...">
+                        </div>
+                        <div class="form-group">
+                            <label for="problem">Problema principal a resolver</label>
+                            <textarea id="problem" name="problem" required placeholder="Tenemos demasiados tickets manuales sin responder..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100" id="submitBtn">Enviar Solicitud</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 S-Solution. Operaciones B2B para Comunidades.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
